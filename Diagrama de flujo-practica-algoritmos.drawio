@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.0.3">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="872" dy="465" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="wnkEUbTyLUrtjzsp8tpu-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;strokeColor=#C73500;fontColor=default;fillColor=#fa6800;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="wnkEUbTyLUrtjzsp8tpu-0" target="wnkEUbTyLUrtjzsp8tpu-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wnkEUbTyLUrtjzsp8tpu-0" value="Inicio" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=light-dark(#FFFFFF,#FFFFFF);rounded=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="370" y="90" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wnkEUbTyLUrtjzsp8tpu-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;strokeColor=#C73500;fontColor=default;fillColor=#fa6800;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="wnkEUbTyLUrtjzsp8tpu-1" target="wnkEUbTyLUrtjzsp8tpu-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wnkEUbTyLUrtjzsp8tpu-1" value="&lt;span style=&quot;background-color: transparent; color: rgb(26, 26, 26);&quot;&gt;Mensaje: &quot;Ingrese una palabra&quot;&lt;/span&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fa6800;strokeColor=#C73500;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;fontColor=#000000;rounded=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="315" y="200" width="190" height="63.33" as="geometry" />
+        </mxCell>
+        <mxCell id="wnkEUbTyLUrtjzsp8tpu-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;strokeColor=#C73500;fontColor=default;fillColor=#fa6800;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="wnkEUbTyLUrtjzsp8tpu-3" target="wnkEUbTyLUrtjzsp8tpu-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wnkEUbTyLUrtjzsp8tpu-3" value="&lt;span style=&quot;color: rgb(26, 26, 26);&quot;&gt;Definir la variable cantidad_letras y asignarle Longitud de palabra_ingresada&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#60a917;strokeColor=#2D7600;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;fontColor=#ffffff;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="290" y="290" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wnkEUbTyLUrtjzsp8tpu-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;strokeColor=#C73500;fontColor=default;fillColor=#fa6800;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="wnkEUbTyLUrtjzsp8tpu-7" target="wnkEUbTyLUrtjzsp8tpu-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wnkEUbTyLUrtjzsp8tpu-7" value="&lt;span style=&quot;color: rgb(26, 26, 26); background-color: transparent;&quot;&gt;Mensaje: &quot;La palabra ingresada tiene&quot;, cantidad_letras, &quot;letras.&quot;&lt;/span&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#fa6800;strokeColor=#C73500;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;fontColor=#000000;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="290" y="450" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wnkEUbTyLUrtjzsp8tpu-9" value="Fin" style="ellipse;whiteSpace=wrap;html=1;rounded=1;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=light-dark(#FFFFFF,#FFFFFF);" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="370" y="560" width="80" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
